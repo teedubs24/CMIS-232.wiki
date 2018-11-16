@@ -17,7 +17,7 @@ Welcome to the CMIS-232 wiki!
 ## Lap 9
 
 ## Lab 10
-* Instructions
+* [Instructions](https://github.com/teedubs24/CMIS-232/wiki/Lab-10-Instructions)
 * [Code](https://github.com/teedubs24/CMIS-232/blob/master/Lab10%20-%20C-Sharp%20Lunch%20Orders)
 
 ## Lab 18&19
